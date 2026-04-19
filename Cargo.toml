@@ -1,0 +1,3 @@
+[workspace]
+members = ["gb-core", "gb-app"]
+resolver = "2"
