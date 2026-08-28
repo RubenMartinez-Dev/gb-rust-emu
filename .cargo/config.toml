@@ -1,0 +1,4 @@
+# Explicitly use the MSVC linker on Windows to avoid Git's link.exe taking priority.
+# This path may need updating if the MSVC toolchain version changes.
+[target.x86_64-pc-windows-msvc]
+linker = "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe"
